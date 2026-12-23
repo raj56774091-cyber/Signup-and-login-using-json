@@ -1,0 +1,1 @@
+I have make this scripts to test my skills and understanding the core concept of the beckend of those websites which has signup and login systems. I tried to recreate those features and upgrade storing data from dict to json module.
